@@ -1,6 +1,6 @@
 # Miftah Apriliandi
 
-**`Cloud Specialist`**
+**`Solution Architect`**
 
 Hello! I'm Miftah Apriliandi, a passionate and detail-driven Cloud Specialist with a strong enthusiasm for building scalable and reliable infrastructures. Currently pursuing a Bachelor’s degree in Informatics Engineering at Telkom University, I combine academic knowledge with real-world cloud expertise to design, deploy, and optimize solutions across AWS, Azure, Alibaba Cloud, and Google Cloud.
 
